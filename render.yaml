@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: usf-scientific-committe
+    runtime: node
+    region: frankfurt
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    directory: .
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
